@@ -1,0 +1,7 @@
+{
+  "/page": "app/page.js",
+  "/auth/login/page": "app/auth/login/page.js",
+  "/AdminDashboard/page": "app/AdminDashboard/page.js",
+  "/AdminDashboard/Complaints-Management/page": "app/AdminDashboard/Complaints-Management/page.js",
+  "/AdminDashboard/Complaints-Management/ComplaintDeletePage/[id]/page": "app/AdminDashboard/Complaints-Management/ComplaintDeletePage/[id]/page.js"
+}
